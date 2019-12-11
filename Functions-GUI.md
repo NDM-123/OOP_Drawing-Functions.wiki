@@ -17,4 +17,4 @@ This class holds the following functions:
 if the user wont get a correct input for the GUI it will use default settings.
 
 
-(https://github.com/NDM-123/OOP_Drawing-Functions/issues/1#issue-536361430)
+![Image Alt](https://github.com/NDM-123/OOP_Drawing-Functions/issues/1#issue-536361430)
