@@ -16,3 +16,4 @@ This class holds the following functions:
 ## Extra Info
 if the user wont get a correct input for the GUI it will use default settings.
 
+![Screenshot (32)](https://user-images.githubusercontent.com/57434608/70705247-5d2f8680-1cdc-11ea-9365-d3ad1a63ff6a.png)
